@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build & render outputs
+remotion/out/
+deck/dist/
+_pages_dist/
+.vite/
+dist/
+coverage/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+
+# Keep rendered talk clips tracked for offline deck & zero-render GitHub Pages deploy
+!deck/public/videos/
+!deck/public/videos/*.mp4
