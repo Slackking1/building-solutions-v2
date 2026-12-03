@@ -6,7 +6,28 @@ Daniel Bo Olesen · Ruka Hub Inspiration Day · Kutaisi, Georgia · 30 November 
 
 ## Resources
 
-<!-- DANIEL: curated resources. -->
+<!-- DRAFT for Daniel to review. Sources so far: his GitHub stars and the tools named in the talk. His YouTube and X picks are not in yet. -->
+
+> Last updated 3 December 2026. AI tools change fast, so parts of this list will be out of date within months. It is a place to start, not a complete list.
+
+### Work in a folder, not in a chat window
+
+- [Claude](https://claude.com/download), [Codex](https://openai.com/codex/) and [Google Antigravity](https://antigravity.google/) are apps that work on the files in a folder on your computer. Pick one and point it at a real project.
+- [opencode](https://opencode.ai/) is an open-source alternative that is not tied to one AI provider.
+- [AGENTS.md](https://agents.md/) is an open format for the short context file that tells the AI how your project works.
+
+### Let the AI check its own work
+
+- [agent-browser](https://github.com/vercel-labs/agent-browser) lets the AI open a web page and look at what it just built.
+- [Ralph](https://github.com/snarktank/ralph) is a small script that runs the AI again and again until every item on a task list is done. It is short enough to read as an example of a feedback loop.
+
+### Always-on assistants, with care
+
+- [Hermes Agent](https://hermes-agent.nousresearch.com/) is an open-source assistant that can connect to email and chat apps. Start read-only, and keep a human approval step before it sends, deletes or pays for anything.
+
+### Video made with code
+
+- [Remotion](https://www.remotion.dev/) makes video from code. The clip in the talk was made with it. Companies should check its license before using it.
 
 ## The two versions
 
