@@ -15,6 +15,8 @@ Daniel Bo Olesen · Ruka Hub Inspiration Day · Kutaisi, Georgia · 30 November 
 
 ## Run V2 locally
 
+Or just give this to you ai https://github.com/Slackking1/building-solutions-v2 and tell i to start it.
+
 ```bash
 npm install
 npm run dev
