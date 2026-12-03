@@ -6,7 +6,7 @@ Daniel Bo Olesen · Ruka Hub Inspiration Day · Kutaisi, Georgia · 30 November 
 
 ## Resources
 
-<!-- DRAFT for Daniel to review. Sources so far: his GitHub stars and the tools named in the talk. His YouTube and X picks are not in yet. -->
+<!-- DRAFT for Daniel to review. Sources: his GitHub stars, his YouTube subscriptions, the accounts he follows on X, and the tools named in the talk. -->
 
 > Last updated 3 December 2026. AI tools change fast, so parts of this list will be out of date within months. It is a place to start, not a complete list.
 
@@ -28,6 +28,15 @@ Daniel Bo Olesen · Ruka Hub Inspiration Day · Kutaisi, Georgia · 30 November 
 ### Video made with code
 
 - [Remotion](https://www.remotion.dev/) makes video from code. The clip in the talk was made with it. Companies should check its license before using it.
+
+### People who build with AI and show their work
+
+- [AI Engineer](https://www.youtube.com/@aiDotEngineer) publishes conference talks by engineers who build AI systems for a living.
+- [Matt Pocock](https://www.youtube.com/@mattpocockuk) teaches AI-assisted coding as engineering, not as "vibe coding".
+- [IndyDevDan](https://www.youtube.com/@indydevdan) shows how he plans work before letting an AI agent build it.
+- [Andrej Karpathy](https://x.com/karpathy) explains how the models work, from someone who has built them.
+- [Boris Cherny](https://x.com/bcherny) created Claude Code and posts how he uses it.
+- [Geoffrey Huntley](https://x.com/GeoffreyHuntley) came up with the loop technique that Ralph, listed above, is built on.
 
 ## The two versions
 
