@@ -26,7 +26,7 @@ The easy way to start is to install one desktop app and let it work with the fil
 
 ## Let the AI check its own work
 
-An AI that can see the result of its own work can fix its own mistakes. That is the feedback loop the talk is about.
+An AI that can see the result of its own work can fix its own mistakes. This is one type of feedback loop.
 
 - [agent-browser](https://github.com/vercel-labs/agent-browser) lets the AI open a web page and look at what it just built. There are other ways to do the same thing, such as browser plugins and browsers made for agents.
 - [Playwright](https://playwright.dev/) is for the day you find a browser task you want to repeat often. You have the AI write a script once, and after that the task runs the same way every time, without AI.
@@ -77,19 +77,24 @@ If someone praises tools like these without a warning, treat it as hype.
 - [Remotion](https://www.remotion.dev/) makes video from code. The clip in the talk was made with it. Companies should check its license before using it.
 - Plain JavaScript in the browser is enough for animation too. Several slides in the talk are animated that way.
 - [Blender](https://www.blender.org/) is a free program for 3D modelling and animation. One technique is to build a simple 3D scene, animate it roughly, and then let an AI video service such as [Higgsfield](https://higgsfield.ai/) turn it into the finished shot. The rough animation already holds the movement and the camera, so the AI only has to make it look good.
-- [Mickmumpitz](https://www.youtube.com/@mickmumpitz) shows this kind of workflow, for example in [AI renderings of your 3D animations](https://www.youtube.com/watch?v=mu3JEfx3PHM).
+- Dan Kieft walks through the whole technique in [Claude + Blender Is The Best Way To Make AI Videos](https://www.youtube.com/watch?v=OO6J2w_FBnE) (YouTube).
+- [Mickmumpitz](https://www.youtube.com/@mickmumpitz) shows this kind of workflow too, for example in [AI renderings of your 3D animations](https://www.youtube.com/watch?v=mu3JEfx3PHM) (YouTube).
 
 ## People who build with AI and show their work
 
-- [AI Engineer](https://www.youtube.com/@aiDotEngineer) publishes conference talks by engineers who build AI systems for a living.
-- [Matt Pocock](https://www.youtube.com/@mattpocockuk) teaches AI-assisted coding as engineering, not as "vibe coding".
-- [IndyDevDan](https://www.youtube.com/@indydevdan) shows how he plans work before letting an AI agent build it.
-- [Dr. Josh C. Simmons](https://www.youtube.com/@drjoshcsimmons) takes apart how AI and the hardware under it work, and how they break.
-- [The Pragmatic Engineer](https://www.youtube.com/@pragmaticengineer) interviews working software engineers.
-- [Modern Software Engineering](https://www.youtube.com/@ModernSoftwareEngineeringYT) covers the engineering habits that also keep AI-written code honest: small steps, tests and fast feedback.
-- [Syntax](https://www.youtube.com/@syntaxfm) is a podcast about web development and AI engineering.
-- [Andrej Karpathy](https://x.com/karpathy) explains how the models work, from someone who has built them.
-- [Boris Cherny](https://x.com/bcherny) created Claude Code and posts how he uses it.
+Treat these people as one voice each in a field that has a thousand, not as the truth. They have opinions. If one of them makes a hundred claims, do not believe all hundred. It is fine to disagree with most of what someone says and still take one good concept from them. Make your own opinion.
+
+X has a lot of the interesting, cutting-edge AI discussion, often before it reaches anywhere else.
+
+- **YouTube:** [AI Engineer](https://www.youtube.com/@aiDotEngineer) publishes conference talks by engineers who build AI systems for a living.
+- **YouTube:** [Matt Pocock](https://www.youtube.com/@mattpocockuk) teaches AI-assisted coding as engineering, not as "vibe coding".
+- **YouTube:** [IndyDevDan](https://www.youtube.com/@indydevdan) shows how he plans work before letting an AI agent build it. He tends to over-engineer his solutions, but sometimes he has good ideas.
+- **YouTube:** [Dr. Josh C. Simmons](https://www.youtube.com/@drjoshcsimmons) takes apart how AI and the hardware under it work, and how they break.
+- **YouTube:** [The Pragmatic Engineer](https://www.youtube.com/@pragmaticengineer) interviews working software engineers.
+- **YouTube:** [Modern Software Engineering](https://www.youtube.com/@ModernSoftwareEngineeringYT) covers the engineering habits that also keep AI-written code honest: small steps, tests and fast feedback.
+- **YouTube:** [Syntax](https://www.youtube.com/@syntaxfm) is a podcast about web development and AI engineering.
+- **X:** [Andrej Karpathy](https://x.com/karpathy) explains how the models work, from someone who has built them.
+- **X:** [Boris Cherny](https://x.com/bcherny) created Claude Code and posts how he uses it.
 
 ## Words worth knowing
 
